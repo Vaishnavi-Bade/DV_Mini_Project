@@ -22,9 +22,6 @@ Dataset contains:
 - Region
 - Economic Indicators
 
-## Dashboard Preview
-(Add screenshot here)
-
 ## Project Files
 - Power BI Dashboard (.pbix)
 - Dataset
